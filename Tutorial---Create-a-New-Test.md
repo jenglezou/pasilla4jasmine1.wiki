@@ -96,7 +96,7 @@ var AngularJSKeywords = {
 module.exports = AngularJSKeywords;
 ````
 
-##Step 7 - Add keywords/Training.private.keywords.js
+##Step 7 - Add keywords/AngularJS.private.keywords.js
 ````javascript
 var AngularJSHomePage = require("../pages/AngularJSHomePage");
 
